@@ -1842,6 +1842,7 @@ LeetCode and GeeksforGeeks
 | [0511-game-play-analysis-i](https://github.com/navvyiin/DSA/tree/master/0511-game-play-analysis-i) |
 | [0550-game-play-analysis-iv](https://github.com/navvyiin/DSA/tree/master/0550-game-play-analysis-iv) |
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/navvyiin/DSA/tree/master/0570-managers-with-at-least-5-direct-reports) |
+| [0585-investments-in-2016](https://github.com/navvyiin/DSA/tree/master/0585-investments-in-2016) |
 ## Bucket Sort
 |  |
 | ------- |
