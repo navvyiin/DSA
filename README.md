@@ -84,6 +84,7 @@ LeetCode and GeeksforGeeks
 | [0539-minimum-time-difference](https://github.com/navvyiin/DSA/tree/master/0539-minimum-time-difference) |
 | [0553-optimal-division](https://github.com/navvyiin/DSA/tree/master/0553-optimal-division) |
 | [0564-find-the-closest-palindrome](https://github.com/navvyiin/DSA/tree/master/0564-find-the-closest-palindrome) |
+| [0587-erect-the-fence](https://github.com/navvyiin/DSA/tree/master/0587-erect-the-fence) |
 | [0788-rotated-digits](https://github.com/navvyiin/DSA/tree/master/0788-rotated-digits) |
 | [0836-rectangle-overlap](https://github.com/navvyiin/DSA/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/navvyiin/DSA/tree/master/0877-stone-game) |
@@ -548,6 +549,7 @@ LeetCode and GeeksforGeeks
 | [0566-reshape-the-matrix](https://github.com/navvyiin/DSA/tree/master/0566-reshape-the-matrix) |
 | [0575-distribute-candies](https://github.com/navvyiin/DSA/tree/master/0575-distribute-candies) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/navvyiin/DSA/tree/master/0581-shortest-unsorted-continuous-subarray) |
+| [0587-erect-the-fence](https://github.com/navvyiin/DSA/tree/master/0587-erect-the-fence) |
 | [0835-image-overlap](https://github.com/navvyiin/DSA/tree/master/0835-image-overlap) |
 | [0874-walking-robot-simulation](https://github.com/navvyiin/DSA/tree/master/0874-walking-robot-simulation) |
 | [0877-stone-game](https://github.com/navvyiin/DSA/tree/master/0877-stone-game) |
@@ -1800,6 +1802,7 @@ LeetCode and GeeksforGeeks
 | [0335-self-crossing](https://github.com/navvyiin/DSA/tree/master/0335-self-crossing) |
 | [0391-perfect-rectangle](https://github.com/navvyiin/DSA/tree/master/0391-perfect-rectangle) |
 | [0478-generate-random-point-in-a-circle](https://github.com/navvyiin/DSA/tree/master/0478-generate-random-point-in-a-circle) |
+| [0587-erect-the-fence](https://github.com/navvyiin/DSA/tree/master/0587-erect-the-fence) |
 | [0836-rectangle-overlap](https://github.com/navvyiin/DSA/tree/master/0836-rectangle-overlap) |
 ## Counting
 |  |
@@ -2220,4 +2223,12 @@ LeetCode and GeeksforGeeks
 |  |
 | ------- |
 | [0583-delete-operation-for-two-strings](https://github.com/navvyiin/DSA/tree/master/0583-delete-operation-for-two-strings) |
+## Convex Hull
+|  |
+| ------- |
+| [0587-erect-the-fence](https://github.com/navvyiin/DSA/tree/master/0587-erect-the-fence) |
+## Polygons
+|  |
+| ------- |
+| [0587-erect-the-fence](https://github.com/navvyiin/DSA/tree/master/0587-erect-the-fence) |
 <!---LeetCode Topics End-->
